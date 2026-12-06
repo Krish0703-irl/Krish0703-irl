@@ -40,15 +40,18 @@ jobs:
           outputs: |
             dist/neon-snake.svg?color_snake=#22d3ee&color_dots=#142036,#0e5a68,#0f8f95,#14c8c3,#67f5f0
 
+      # snk writes dist/ from a root-owned container, so gather everything in a fresh folder
       - name: Collect generated images
-        run: cp profile-3d-contrib/*.svg dist/
+        run: |
+          mkdir -p out
+          cp profile-3d-contrib/*.svg dist/*.svg out/
 
-      # Replaces the contents of the `output` branch with dist/, keeping main clean
+      # Replaces the contents of the `output` branch with out/, keeping main clean
       - name: Publish to output branch
         uses: crazy-max/ghaction-github-pages@v5
         with:
           target_branch: output
-          build_dir: dist
+          build_dir: out
           commit_message: "chore: update profile visuals"
           jekyll: false
         env:
