@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="200" viewBox="0 0 1200 200" role="img" aria-label="Merged pull requests: gajae-code (3 merged PRs), Eventra (4 merged PRs), EaseMotion-css (1 merged PR), AI-dev-assistant (1 merged PR)">
+<defs>
+  <linearGradient id="neon" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#67f5f0"/><stop offset="0.5" stop-color="#3b82f6"/><stop offset="1" stop-color="#a855f7"/>
+  </linearGradient>
+  <linearGradient id="rule" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#22d3ee"/><stop offset="0.6" stop-color="#a855f7" stop-opacity="0.7"/><stop offset="1" stop-color="#a855f7" stop-opacity="0"/>
+  </linearGradient>
+  <radialGradient id="glowC" cx="0" cy="0" r="0.9">
+    <stop offset="0" stop-color="#22d3ee" stop-opacity="0.16"/><stop offset="1" stop-color="#22d3ee" stop-opacity="0"/>
+  </radialGradient>
+  <radialGradient id="glowP" cx="1" cy="1" r="0.9">
+    <stop offset="0" stop-color="#a855f7" stop-opacity="0.14"/><stop offset="1" stop-color="#a855f7" stop-opacity="0"/>
+  </radialGradient>
+  <filter id="glow" x="-10%" y="-60%" width="120%" height="220%">
+    <feGaussianBlur stdDeviation="4" result="b"/>
+    <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+</defs>
+<rect x="1" y="1" width="1198" height="198" rx="16" fill="#0a0f1f" stroke="#1e2a44" stroke-width="2"/><rect x="1" y="1" width="1198" height="198" rx="16" fill="url(#glowC)"/><rect x="1" y="1" width="1198" height="198" rx="16" fill="url(#glowP)"/><text x="40" y="56" font-family="'Segoe UI','Inter','Helvetica Neue',Ubuntu,Arial,sans-serif" font-size="24" font-weight="400" fill="#8b9bc4" >Merged pull requests in projects I didn't start</text><rect x="40" y="86" width="264" height="80" rx="12" fill="#22d3ee" fill-opacity="0.08" stroke="#22d3ee" stroke-opacity="0.5"/><text x="60" y="120" font-family="'Segoe UI','Inter','Helvetica Neue',Ubuntu,Arial,sans-serif" font-size="23" font-weight="700" fill="#22d3ee" >gajae-code</text><text x="60" y="150" font-family="'JetBrains Mono','Fira Code',Consolas,'DejaVu Sans Mono',monospace" font-size="18" font-weight="400" fill="#c8d3f5" >3 merged PRs</text><rect x="324" y="86" width="264" height="80" rx="12" fill="#14c8c3" fill-opacity="0.08" stroke="#14c8c3" stroke-opacity="0.5"/><text x="344" y="120" font-family="'Segoe UI','Inter','Helvetica Neue',Ubuntu,Arial,sans-serif" font-size="23" font-weight="700" fill="#14c8c3" >Eventra</text><text x="344" y="150" font-family="'JetBrains Mono','Fira Code',Consolas,'DejaVu Sans Mono',monospace" font-size="18" font-weight="400" fill="#c8d3f5" >4 merged PRs</text><rect x="608" y="86" width="264" height="80" rx="12" fill="#3b82f6" fill-opacity="0.08" stroke="#3b82f6" stroke-opacity="0.5"/><text x="628" y="120" font-family="'Segoe UI','Inter','Helvetica Neue',Ubuntu,Arial,sans-serif" font-size="23" font-weight="700" fill="#3b82f6" >EaseMotion-css</text><text x="628" y="150" font-family="'JetBrains Mono','Fira Code',Consolas,'DejaVu Sans Mono',monospace" font-size="18" font-weight="400" fill="#c8d3f5" >1 merged PR</text><rect x="892" y="86" width="264" height="80" rx="12" fill="#a855f7" fill-opacity="0.08" stroke="#a855f7" stroke-opacity="0.5"/><text x="912" y="120" font-family="'Segoe UI','Inter','Helvetica Neue',Ubuntu,Arial,sans-serif" font-size="23" font-weight="700" fill="#a855f7" >AI-dev-assistant</text><text x="912" y="150" font-family="'JetBrains Mono','Fira Code',Consolas,'DejaVu Sans Mono',monospace" font-size="18" font-weight="400" fill="#c8d3f5" >1 merged PR</text>
+</svg>

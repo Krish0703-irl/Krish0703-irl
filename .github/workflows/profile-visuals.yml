@@ -1,0 +1,55 @@
+name: Profile visuals
+
+on:
+  schedule:
+    - cron: "30 21 * * *" # 03:00 IST, after the day's contributions settle
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/profile-visuals.yml
+      - .github/profile-3d-settings.json
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-visuals
+  cancel-in-progress: true
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+
+      # 3D contribution city, themed by .github/profile-3d-settings.json
+      # -> profile-3d-contrib/profile-neon-city.svg
+      - name: Generate 3D contribution city
+        uses: yoshi389111/github-profile-3d-contrib@v0.9.3
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          USERNAME: ${{ github.repository_owner }}
+          SETTING_JSON: .github/profile-3d-settings.json
+
+      # Contribution snake in the same teal palette -> dist/neon-snake.svg
+      - name: Generate contribution snake
+        uses: Platane/snk@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/neon-snake.svg?color_snake=#22d3ee&color_dots=#142036,#0e5a68,#0f8f95,#14c8c3,#67f5f0
+
+      - name: Collect generated images
+        run: cp profile-3d-contrib/*.svg dist/
+
+      # Replaces the contents of the `output` branch with dist/, keeping main clean
+      - name: Publish to output branch
+        uses: crazy-max/ghaction-github-pages@v5
+        with:
+          target_branch: output
+          build_dir: dist
+          commit_message: "chore: update profile visuals"
+          jekyll: false
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

@@ -1,0 +1,17 @@
+{
+  "type": "normal",
+  "fileName": "profile-neon-city.svg",
+  "backgroundColor": "#0a0f1f",
+  "foregroundColor": "#c8d3f5",
+  "strongColor": "#22d3ee",
+  "weakColor": "#5b6a8c",
+  "radarColor": "#a855f7",
+  "growingAnimation": true,
+  "contribColors": [
+    "#142036",
+    "#0e5a68",
+    "#0f8f95",
+    "#14c8c3",
+    "#67f5f0"
+  ]
+}

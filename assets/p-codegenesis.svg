@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="590" height="250" viewBox="0 0 590 250" role="img" aria-label="CodeGenesis: Turns finished code into step-by-step interactive lessons. (React, TypeScript, FastAPI)">
+<defs>
+  <linearGradient id="neon" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#67f5f0"/><stop offset="0.5" stop-color="#3b82f6"/><stop offset="1" stop-color="#a855f7"/>
+  </linearGradient>
+  <linearGradient id="rule" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#22d3ee"/><stop offset="0.6" stop-color="#a855f7" stop-opacity="0.7"/><stop offset="1" stop-color="#a855f7" stop-opacity="0"/>
+  </linearGradient>
+  <radialGradient id="glowC" cx="0" cy="0" r="0.9">
+    <stop offset="0" stop-color="#22d3ee" stop-opacity="0.16"/><stop offset="1" stop-color="#22d3ee" stop-opacity="0"/>
+  </radialGradient>
+  <radialGradient id="glowP" cx="1" cy="1" r="0.9">
+    <stop offset="0" stop-color="#a855f7" stop-opacity="0.14"/><stop offset="1" stop-color="#a855f7" stop-opacity="0"/>
+  </radialGradient>
+  <filter id="glow" x="-10%" y="-60%" width="120%" height="220%">
+    <feGaussianBlur stdDeviation="4" result="b"/>
+    <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+</defs>
+<rect x="1" y="1" width="588" height="248" rx="16" fill="#0a0f1f" stroke="#1e2a44" stroke-width="2"/><rect x="1" y="1" width="588" height="248" rx="16" fill="url(#glowC)"/><rect x="1" y="1" width="588" height="248" rx="16" fill="url(#glowP)"/><rect x="1" y="1" width="588" height="5" rx="2" fill="url(#neon)"/><text x="32" y="66" font-family="'Segoe UI','Inter','Helvetica Neue',Ubuntu,Arial,sans-serif" font-size="32" font-weight="700" fill="#67f5f0" filter="url(#glow)">CodeGenesis</text><text x="534" y="64" font-family="'Segoe UI','Inter','Helvetica Neue',Ubuntu,Arial,sans-serif" font-size="28" font-weight="400" fill="#8b9bc4" >↗</text><text x="32" y="112" font-family="'Segoe UI','Inter','Helvetica Neue',Ubuntu,Arial,sans-serif" font-size="23" font-weight="400" fill="#c8d3f5" >Turns finished code into step-by-step</text><text x="32" y="146" font-family="'Segoe UI','Inter','Helvetica Neue',Ubuntu,Arial,sans-serif" font-size="23" font-weight="400" fill="#c8d3f5" >interactive lessons.</text><rect x="32" y="186" width="76" height="32" rx="16" fill="#22d3ee" fill-opacity="0.12" stroke="#22d3ee" stroke-opacity="0.6"/><text x="45" y="208" font-family="'JetBrains Mono','Fira Code',Consolas,'DejaVu Sans Mono',monospace" font-size="16" font-weight="500" fill="#22d3ee" >React</text><rect x="118" y="186" width="126" height="32" rx="16" fill="#22d3ee" fill-opacity="0.12" stroke="#22d3ee" stroke-opacity="0.6"/><text x="131" y="208" font-family="'JetBrains Mono','Fira Code',Consolas,'DejaVu Sans Mono',monospace" font-size="16" font-weight="500" fill="#22d3ee" >TypeScript</text><rect x="254" y="186" width="96" height="32" rx="16" fill="#22d3ee" fill-opacity="0.12" stroke="#22d3ee" stroke-opacity="0.6"/><text x="267" y="208" font-family="'JetBrains Mono','Fira Code',Consolas,'DejaVu Sans Mono',monospace" font-size="16" font-weight="500" fill="#22d3ee" >FastAPI</text>
+</svg>
